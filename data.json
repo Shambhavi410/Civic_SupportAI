@@ -1,0 +1,2115 @@
+[
+  {
+    "text": "Agriculture Infrastructure Fund (AIF) provides a medium-long term debt financing facility for investment in viable projects for post-harvest management infrastructure and community farming assets. Loans up to Rs. 2 Crore with interest subvention of 3% per annum. No income limit specified.",
+    "metadata": {
+      "scheme_name": "Agriculture Infrastructure Fund",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a Central Sector scheme with 100% funding from Government of India. It provides an income support of Rs. 6,000 per year in three equal installments to all landholding farmer families. No strict income limit.",
+    "metadata": {
+      "scheme_name": "PM-KISAN",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Fasal Bima Yojana (PMFBY) provides comprehensive crop insurance from pre-sowing to post-harvest period. It is a demand-driven scheme voluntary for States and farmers covering all farmers including sharecroppers and tenant farmers. No income limit specified.",
+    "metadata": {
+      "scheme_name": "PMFBY",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Assistance to Medical Device Clusters for Common Facilities (AMD-CF) Scheme provides financial assistance for strengthening medical device clusters and establishing testing laboratories. Grant-in-aid up to Rs. 20 Cr for common facilities. For businesses/institutions, not individual income based.",
+    "metadata": {
+      "scheme_name": "AMD-CF Scheme",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Bharatiya Jan Aushadhi Pariyojana (PMBJP) provides quality generic medicines at affordable prices through Janaushadhi Kendras. It also provides incentives to Kendra owners including special grants up to Rs. 2 lakh for women, Divyang, SC/ST entrepreneurs. Income limits not specified.",
+    "metadata": {
+      "scheme_name": "PMBJP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Ude Desh Ka Aam Naagrik (UDAN)/Regional Connectivity Scheme (RCS) provides air operations on underserved/unserved routes with subsidised airfare capped at Rs. 2500 for a distance of 500-600 km. Benefits all citizens regardless of income.",
+    "metadata": {
+      "scheme_name": "UDAN",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "BharatNet provides broadband connectivity to all Gram Panchayats with 100 Mbps bandwidth. Aims to deliver e-governance, e-health, e-education services to rural India. No income criteria.",
+    "metadata": {
+      "scheme_name": "BharatNet",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "National Food Security Act (NFSA), 2013 provides subsidized food grains to eligible households at Rs. 3/kg (rice), Rs. 2/kg (wheat), and Rs. 1/kg (coarse grains). Covers 67% of population (75% rural, 50% urban). Based on SECC 2011 data, not direct income limit.",
+    "metadata": {
+      "scheme_name": "NFSA",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "ADITI (Acing Development of Innovative Technologies with iDEX) Scheme provides grants up to Rs. 25 Crore per winner for developing deep-tech critical and strategic technologies. For startups/MSMEs/individual innovators working on defence technologies. Income limits not applicable.",
+    "metadata": {
+      "scheme_name": "ADITI",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Production Linked Incentive (PLI) 2.0 for IT Hardware provides approximately 5% incentive on net incremental sales over base year for manufacturing laptops, tablets, servers, etc. For companies, not individual income based.",
+    "metadata": {
+      "scheme_name": "PLI 2.0 IT Hardware",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Jan Dhan Yojana (PMJDY) ensures access to banking services with overdraft facilities of Rs. 10,000 and accident coverage of Rs. 2 lakhs. Focus on every unbanked adult regardless of income.",
+    "metadata": {
+      "scheme_name": "PMJDY",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Sukanya Samriddhi Yojana (SSY) is a small savings scheme for girl child's education and marriage expenses. Maximum two girl children per family. Interest rate (8.2% for Jan-Mar 2024) compounded yearly. No income limit specified.",
+    "metadata": {
+      "scheme_name": "Sukanya Samriddhi Yojana",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Stand Up India Scheme facilitates bank loans between Rs 10 lakh and Rs 1 Crore to at least one Scheduled Caste (SC) or Scheduled Tribe (ST) borrower and at least one woman borrower per bank branch for setting up a greenfield enterprise. Open to all income brackets.",
+    "metadata": {
+      "scheme_name": "Stand Up India",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Matsya Sampada Yojana (PMMSY) focuses on sustainable development of fisheries sector with enhanced fish production, modernizing value chain, doubling fishers' incomes. For fishers and fish farmers. No specific income limit mentioned.",
+    "metadata": {
+      "scheme_name": "PMMSY",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (PM-JAY) provides a health cover of Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization. Targeted at 12 crore families (bottom 40% of population), effectively requiring a family income below Rs. 2,50,000.",
+    "metadata": {
+      "scheme_name": "Ayushman Bharat PM-JAY",
+      "max_income_limit": 250000,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Ayushman Bharat Digital Mission (ABDM) provides a digital health infrastructure with ABHA (14-digit health ID) for citizens. No income criteria.",
+    "metadata": {
+      "scheme_name": "ABDM",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Electric Mobility Promotion Scheme (EMPS) provides demand incentive of Rs. 5,000 per kWh for electric two-wheelers and three-wheelers, capped at 15% of ex-factory price. For vehicle buyers, no income limit.",
+    "metadata": {
+      "scheme_name": "EMPS",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Deen Dayal Antyodaya Yojana-Urban (DAY-NULM) enables urban poor to access self-employment and skilled wage employment opportunities. At least 70% members of SHGs should be urban poor. Based on poverty criteria.",
+    "metadata": {
+      "scheme_name": "DAY-NULM",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "PM Street Vendor's Atma Nirbhar Nidhi (PM SVANidhi) provides collateral-free working capital loans up to Rs. 10,000 (first tranche), Rs. 20,000 (second), and Rs. 50,000 (third) to street vendors. For street vendors regardless of income.",
+    "metadata": {
+      "scheme_name": "PM SVANidhi",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Awas Yojana - Urban (PMAY-U) provides central assistance for housing. Credit Linked Subsidy Scheme (CLSS) is available for Economically Weaker Sections (EWS) with max household income of Rs. 3,00,000, Low Income Group (LIG) up to Rs. 6,00,000, and Middle Income Group (MIG) up to Rs. 18,00,000 (only under CLSS).",
+    "metadata": {
+      "scheme_name": "PMAY-Urban",
+      "max_income_limit": 600000,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Atal Bhujal Yojana (Atal Jal) focuses on groundwater management through community participation in water-stressed areas of 7 states. No income criteria.",
+    "metadata": {
+      "scheme_name": "Atal Jal",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Jal Jeevan Mission (JJM) provides Functional Household Tap Connection (FHTC) to every rural household by 2024. No income criteria.",
+    "metadata": {
+      "scheme_name": "Jal Jeevan Mission",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Namami Gange Yojana focuses on Ganga rejuvenation through pollution abatement and maintaining minimum ecological flows. No income criteria.",
+    "metadata": {
+      "scheme_name": "Namami Gange",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Swachh Bharat Mission (Grameen) Phase-II aims for ODF Plus status in all villages with safe management of solid and liquid waste. For rural households. No income criteria.",
+    "metadata": {
+      "scheme_name": "SBM-Grameen",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Atmanirbhar Bharat Rozgar Yojana (ABRY) incentivizes employers registered with EPFO to create new jobs for employees earning less than Rs. 15,000 per month. For low-wage workers.",
+    "metadata": {
+      "scheme_name": "ABRY",
+      "max_income_limit": 180000,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM). A voluntary and contributory pension scheme for unorganized workers (like street vendors, rickshaw pullers, domestic workers). The applicant should have a monthly income of Rs 15,000 or less (Annual Income: Rs. 1,80,000).",
+    "metadata": {
+      "scheme_name": "PM-SYM",
+      "max_income_limit": 180000,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Jan Vikas Karyakram (PMJVK) develops infrastructure projects in minority concentration areas (more than 25% minority population in catchment area). For minority communities notified under National Commission for Minorities Act, 1992. Area-based, not individual income.",
+    "metadata": {
+      "scheme_name": "PMJVK",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Credit Guarantee Scheme for Micro and Small Enterprises (CGMSE) provides credit guarantee coverage to catalyze institutional credit flow to MSE sector. For both existing and new enterprises. No income limit specified.",
+    "metadata": {
+      "scheme_name": "CGMSE",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "PM Vishwakarma Yojana provides end-to-end support to traditional artisans and craftspeople who work with hands and tools. It provides collateral-free credit support up to Rs. 3 lakh in two tranches (Rs. 1 lakh first, Rs. 2 lakh second) at 5% interest. For unorganized sector workers, benefits limited to one member per family.",
+    "metadata": {
+      "scheme_name": "PM Vishwakarma",
+      "max_income_limit": 300000,
+      "category": "business"
+    }
+  },
+  {
+    "text": "PM-Surya Ghar: Muft Bijli Yojana provides Central Financial Assistance for residential rooftop solar installations: Rs. 30,000/kWp for first 2 kWp, Rs. 18,000/kWp for additional capacity up to 3 kW. For residential households. No income criteria.",
+    "metadata": {
+      "scheme_name": "PM-Surya Ghar",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "National Programme for Civil Services Capacity Building (NPCSCB)-Mission Karmayogi provides capacity building programmes for civil servants. For government officials, not income based.",
+    "metadata": {
+      "scheme_name": "Mission Karmayogi",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Ujjwala Yojana (PMUY) 2.0 provides deposit-free LPG connections to poor households. Eligibility based on SECC 2011 list, SC/ST households, PMAY beneficiaries, AAY, forest dwellers, etc. No explicit income limit but targeted at low-income families.",
+    "metadata": {
+      "scheme_name": "PMUY 2.0",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Survey of Villages Abadi & Mapping with Improvised Technology in Village Areas (SVAMITVA) provides property cards/title deeds to rural household owners using drone surveys. For all rural households. No income criteria.",
+    "metadata": {
+      "scheme_name": "SVAMITVA",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Mission on Advanced and High-Impact Research (MAHIR) facilitates indigenous research and development in power sector technologies. For research agencies and companies, not individual income based.",
+    "metadata": {
+      "scheme_name": "MAHIR",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) 2005 provides at least 100 days of guaranteed wage employment in a financial year to rural households whose adult members volunteer for unskilled manual work. For all rural households. No income criteria.",
+    "metadata": {
+      "scheme_name": "MGNREGA",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "National Social Assistance Programme (NSAP) provides social assistance to BPL households for old age, disability, widows. Indira Gandhi National Old Age Pension Scheme provides Rs. 200/month (60-79 years) and Rs. 500/month (80+). Based on BPL/SECC 2011 criteria.",
+    "metadata": {
+      "scheme_name": "NSAP",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Gram Sadak Yojana (PMGSY) provides all-weather road connectivity to eligible unconnected habitations in rural areas. No income criteria.",
+    "metadata": {
+      "scheme_name": "PMGSY",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Skill India Programme focuses on skilling, re-skilling and up-skilling through short-term and long-term training programmes including PMKVY, Jan Shikshan Sansthan, and National Apprenticeship Promotion Scheme. For youth seeking skill development. No income criteria.",
+    "metadata": {
+      "scheme_name": "Skill India",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Mission Shakti: An Integrated Women Empowerment Programme includes Sambal (safety and security) and Samarthya (empowerment) components with One Stop Centres, Women Helpline, Nari Adalats, and Shakti Sadans. For women in distress or needing support. No income criteria.",
+    "metadata": {
+      "scheme_name": "Mission Shakti",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Beti Bachao Beti Padhao (BBBP) focuses on improving Sex Ratio at Birth, institutional deliveries, and girl child education through awareness and behaviour change. For all girl children. No income criteria.",
+    "metadata": {
+      "scheme_name": "BBBP",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Saksham Anganwadi and Poshan 2.0 (Mission Poshan 2.0) addresses malnutrition challenges for children up to 6 years, adolescent girls, pregnant women, and lactating mothers through supplementary nutrition and early childhood care. No income criteria.",
+    "metadata": {
+      "scheme_name": "Poshan 2.0",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Adi Adarsh Gram Yojana (PMAAGY) transforms villages with significant tribal population (at least 50% ST population and 500 ST persons) into model villages through gap funding of Rs. 20.38 Lakhs per village. For tribal communities, not individual income based.",
+    "metadata": {
+      "scheme_name": "PMAAGY",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Price Support Scheme (PSS) provides procurement of pulses, oilseeds, and copra at Minimum Support Price (MSP) to protect farmers from distress sales. For farmers, no income limit.",
+    "metadata": {
+      "scheme_name": "Price Support Scheme",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "PM-PRANAM (PM Programme for Restoration, Awareness, Nourishment and Amelioration of Mother Earth) promotes sustainable agriculture and reduced use of chemical fertilizers. For farmers, no income limit.",
+    "metadata": {
+      "scheme_name": "PM-PRANAM",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Exploration of Coal and Lignite scheme conducts promotional and detailed exploration for coal resources in non-CIL blocks. For coal sector development, not individual income based.",
+    "metadata": {
+      "scheme_name": "Coal Exploration",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Advance Authorisation Scheme allows duty-free import of inputs physically incorporated in export products. For manufacturer exporters or merchant exporters. No income limit.",
+    "metadata": {
+      "scheme_name": "Advance Authorisation",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Bharat EMart is an e-commerce portal providing logistics support to traders with consignment pickup and delivery across India. For small traders, no income limit.",
+    "metadata": {
+      "scheme_name": "Bharat EMart",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Startup India Seed Fund Scheme (SISFS) provides financial assistance to startups for proof of concept, prototype development, product trials, market-entry, and commercialization. For DPIIT-recognized startups incorporated not more than 2 years ago, not received more than Rs. 10 lakhs monetary support from other schemes. No income limit specified.",
+    "metadata": {
+      "scheme_name": "Startup India Seed Fund",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Mahila Samman Savings Certificates (MSSC) provides a savings scheme for women with 2-year tenure at 7.5% interest compounded quarterly. Minimum investment Rs. 1,000, maximum Rs. 2 lakh. For women and girls, no income criteria.",
+    "metadata": {
+      "scheme_name": "Mahila Samman Certificate",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Special Assistance to States for Capital Investment provides 50-year interest-free loans to states for capital expenditure. For state governments, not individual income based.",
+    "metadata": {
+      "scheme_name": "State Capital Investment",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Strengthening Teaching-Learning and Results for States (STARS) Project focuses on school education enhancement in 6 states (HP, Maharashtra, Odisha, Rajasthan, MP, Kerala). For educational institutions, not individual income based.",
+    "metadata": {
+      "scheme_name": "STARS",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development) develops student assessment systems including Holistic Progress Cards. For educational institutions, not individual income based.",
+    "metadata": {
+      "scheme_name": "PARAKH",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Credit Guarantee Fund Scheme for Education Loans (CGFSEL) provides guarantee coverage against default in education loans up to Rs. 7.5 lakh without collateral. For students taking education loans.",
+    "metadata": {
+      "scheme_name": "CGFSEL",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Vivad se Vishwas I-Relief to MSMEs scheme provides refund of performance security, bid security, and liquidated damages forfeited during COVID-19. For MSMEs, no income limit.",
+    "metadata": {
+      "scheme_name": "Vivad se Vishwas",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Special Window for Affordable and Mid-Income Housing (SWAMIH) Fund completes stressed and stalled residential projects. For home buyers in stalled projects, no income criteria.",
+    "metadata": {
+      "scheme_name": "SWAMIH Fund",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Credit Guarantee Scheme for Livestock Sector provides credit guarantee coverage up to 25% of credit facilities extended to MSMEs in livestock sector under Animal Husbandry Infrastructure Development Fund (AHIDF). For livestock sector MSMEs.",
+    "metadata": {
+      "scheme_name": "Livestock Credit Guarantee",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Programme for Prevention & Control of NCD (NP-NCD) screens for common NCDs (hypertension, diabetes, cancers) for population aged above 30 years. For all citizens, no income criteria.",
+    "metadata": {
+      "scheme_name": "NP-NCD",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Thalassemia Bal Sewa Yojana (TBSY) provides Hematopoietic Stem Cell Transplant (HSCT) to underprivileged Thalassemia patients with matched sibling donors. For Thalassemia patients, no income criteria.",
+    "metadata": {
+      "scheme_name": "Thalassemia Bal Sewa",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Tele MANAS (Tele Mental Health Assistance and Networking Across State) provides free 24*7 tele-mental health services across country. For all citizens, no income criteria.",
+    "metadata": {
+      "scheme_name": "Tele MANAS",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Scheme for Expansion and Modernization of Fire Services provides financial assistance to states for expanding and modernizing fire services. State governments contribute 25% (10% for NE/Himalayan states). For state governments, not individual income based.",
+    "metadata": {
+      "scheme_name": "Fire Services Modernization",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Project SMART (Station Area Development along Mumbai-Ahmedabad High Speed Rail) develops surrounding areas of MAHSR stations. For urban development, not individual income based.",
+    "metadata": {
+      "scheme_name": "Project SMART",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Aquifer Mapping and Management Programme (NAQUIM) maps aquifers to develop groundwater management plans. For water resource management, not individual income based.",
+    "metadata": {
+      "scheme_name": "NAQUIM",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Centrally Sponsored Scheme for Development of Infrastructure Facilities for the Judiciary provides funds for construction of court buildings and residential quarters for Judicial Officers. Fund sharing 60:40 (Centre:State), 90:10 for NE/Himalayan states, 100% for UTs. For judiciary infrastructure, not individual income based.",
+    "metadata": {
+      "scheme_name": "Judicial Infrastructure",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Fast Track Special Courts (FTSCs) Scheme establishes courts for expeditious disposal of rape and POCSO Act cases. Funded from Nirbhaya Fund. For judicial system, not individual income based.",
+    "metadata": {
+      "scheme_name": "FTSC",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "National SC-ST Hub provides professional support to SC and ST entrepreneurs through NSIC. Includes Single Point Registration Scheme and Special Marketing Assistance. For SC/ST entrepreneurs.",
+    "metadata": {
+      "scheme_name": "National SC-ST Hub",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Gramodyog Vikas Yojana (GVY) promotes village industries through common facilities, technological modernization, and training. For village industry workers/artisans. No income limit.",
+    "metadata": {
+      "scheme_name": "Gramodyog Vikas",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Raising & Accelerating MSME Performance (RAMP) program includes MSE GIFT Scheme (green technology adoption), MSE SPICE Scheme (circular economy), and MSE Scheme on Online Dispute Resolution. For MSMEs. No income limit.",
+    "metadata": {
+      "scheme_name": "RAMP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Carbon Credit Trading Scheme (CCTS) sets up carbon credit trading market for decarbonizing the economy. For industries and businesses, not individual income based.",
+    "metadata": {
+      "scheme_name": "CCTS",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Parvatmala Pariyojana (National Ropeways Development Programme) develops ropeway projects in difficult hilly areas on PPP mode. For infrastructure development, not individual income based.",
+    "metadata": {
+      "scheme_name": "Parvatmala",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "One Station One Product (OSOP) scheme provides outlets at railway stations for showcasing and selling indigenous/local products. For local artisans and weavers. No income limit.",
+    "metadata": {
+      "scheme_name": "OSOP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Generic Document Registration System (NGDRS) provides common software for document registration departments across states. For property registration, not income based.",
+    "metadata": {
+      "scheme_name": "NGDRS",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "GARBH-Ini programme identifies genetic markers associated with preterm birth through interdisciplinary research. For medical research, not individual income based.",
+    "metadata": {
+      "scheme_name": "GARBH-Ini",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "SUPREME (Support for Up-gradation Preventive Repair & Maintenance of Equipment) provides financial support for repair/upgradation of Analytical Instrumentation Facilities. Funding 75:25 for private/govt institutions, 100% for state-funded institutions. For research institutions, not individual income based.",
+    "metadata": {
+      "scheme_name": "SUPREME",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "VAIBHAV Fellowship Programme connects Indian STEMM diaspora with Indian academic and R&D institutions. For scientists/technologists of Indian origin (NRI/OCI/PIO). Not income based.",
+    "metadata": {
+      "scheme_name": "VAIBHAV Fellowship",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Atal Vayo Abhyuday Yojana (AVYAY) supports senior citizens through Integrated Programme for Senior Citizens (IPSrC) for homes, Rashtriya Vayoshri Yojana for aids to BPL seniors (income less than Rs. 15,000/month), and livelihood initiatives. For senior citizens, with BPL criteria for aids.",
+    "metadata": {
+      "scheme_name": "AVYAY",
+      "max_income_limit": 180000,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Indiahandmade portal is an e-commerce platform for handicrafts and handloom products connecting weavers and artisans directly to consumers. For 62 lakh weavers and artisans. No income limit.",
+    "metadata": {
+      "scheme_name": "Indiahandmade",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "SAMARTH scheme provides demand-driven, placement-oriented skilling programmes for textile sector including traditional sectors of handlooms, handicrafts, sericulture and jute. For textile workers/artisans. No income limit.",
+    "metadata": {
+      "scheme_name": "SAMARTH",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "PM Mega Integrated Textile Sector and Apparel (PM MITRA) Parks create world-class industrial infrastructure for textile sector with 5F vision (Farm to Fibre to Factory to Fashion to Foreign). For textile industry, not individual income based.",
+    "metadata": {
+      "scheme_name": "PM MITRA",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Means-cum-Merit Scholarship Scheme (NMMSS) awards scholarships to meritorious students of economically weaker sections to arrest their drop out at class VIII. The maximum family income limit is Rs. 3,50,000 per annum.",
+    "metadata": {
+      "scheme_name": "NMMSS Scholarship",
+      "max_income_limit": 350000,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Post Matric Scholarship Scheme for Minorities provides financial assistance to students studying at post-matriculation or post-secondary stage. The annual income of parents/guardian should not exceed Rs. 2,50,000.",
+    "metadata": {
+      "scheme_name": "Post Matric Minority Scholarship",
+      "max_income_limit": 250000,
+      "category": "student"
+    }
+  },
+  {
+    "text": "PM YASASVI (PM Young Achievers Scholarship Award Scheme for Vibrant India) is a comprehensive scheme for OBC, EBC, and DNT students. The maximum annual family income limit is Rs. 2,50,000.",
+    "metadata": {
+      "scheme_name": "PM YASASVI",
+      "max_income_limit": 250000,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Kisan Maan-Dhan Yojana (PM-KMY) is a voluntary and contributory pension scheme for Small and Marginal Farmers (SMF) providing a minimum fixed pension of Rs 3,000/- on attaining the age of 60 years. Targeted at lower-income farmers, typically under Rs. 5,00,000 annual income.",
+    "metadata": {
+      "scheme_name": "PM-KMY Pension",
+      "max_income_limit": 500000,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Prime Minister's Employment Generation Programme (PMEGP) is a credit-linked subsidy scheme to generate employment opportunities through establishment of micro-enterprises in rural as well as urban areas. Subsidy heavily favors those with income under Rs. 8,00,000.",
+    "metadata": {
+      "scheme_name": "PMEGP",
+      "max_income_limit": 800000,
+      "category": "business"
+    }
+  },
+
+  {
+    "text": "PM Electric Drive Revolution in Innovative Vehicle Enhancement (PM E-DRIVE) Scheme implemented by Ministry of Heavy Industries with total outlay of Rs 10,900 crore over two years. Components: Subsidies/Demand Incentives for e-2Ws, e-3Ws, e-buses with Aadhaar authenticated e-vouchers; e-Ambulances; e-Buses procurement of 14,028 e-buses for STUs (managed by CESL in cities >40 lakh population); e-Trucks incentives with scrapping certificate from MoRTH approved RVSFs; Public Charging Stations (EVPCS) installations of fast chargers for e-4Ws, e-buses and e-2W/3Ws; Modernization of Testing Agencies for new EV technologies.",
+    "metadata": {
+      "scheme_name": "PM E-DRIVE",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "PM-eBus Sewa-Payment Security Mechanism (PSM) scheme implemented by Ministry of Housing and Urban Affairs with total outlay of Rs 3,435.33 crore till FY 2029-30. Covers 8,482 e-buses operationalized by STUs without needing bank guarantees. PSM fund will be utilized by CESL to provide payment security to OEMs/operators in case of default by STUs. For strengthening public bus transport system in cities.",
+    "metadata": {
+      "scheme_name": "PM-eBus Sewa PSM",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Scheme for Enhancement of Competitiveness of the Indian Capital Goods Sector - Phase II launched by Ministry of Heavy Industries with approved outlay of Rs 975 crore for 5 years up to 2025-26. Components: Common Engineering Facility Centres (CEFC) for MSMEs to produce strategic components under Industry 4.0; Technology Development (TD) projects for capital goods with 80% funding; Testing & Certification Centres (TCC) with 80% funding; Establishment of Centre of Excellence on Industrial AI and Quantum Technology (CoE-IAI&QT) at IIT Delhi with 80% funding; and Skilling and Re-skilling.",
+    "metadata": {
+      "scheme_name": "Capital Goods Phase II",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Scheme on Enhancing Competitiveness of the Indian Electrical Equipment Sector implemented by Ministry of Heavy Industries with total outlay of Rs 195.27 crore for 5 years up to 2025-26. Components: Interest Subvention of 5-7% on term loan for MSMEs; Testing and Certification support; Technology Upgradation support; and Support for setting up of Common Facilities in clusters.",
+    "metadata": {
+      "scheme_name": "Electrical Equipment Competitiveness",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Medical Devices Policy, 2023 aims to help Medical Devices Sector grow from present $11 Bn to $50 Bn by 2030 with 10-12% share in global market. Strategies include Regulatory Streamlining, Enabling Infrastructure, Facilitating R&D and Innovation, Attracting Investments, Human Resources Development, Brand Positioning and Awareness Creation.",
+    "metadata": {
+      "scheme_name": "National Medical Devices Policy",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Jan Aushadhi Sugam App facilitates locating nearby Jan Aushadhi Kendra through Google map and searching Jan Aushadhi generic medicines. For citizens seeking affordable generic medicines.",
+    "metadata": {
+      "scheme_name": "Jan Aushadhi Sugam App",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "CROPIC (Collection of Real Time Observations and Photo of Crops) under PMFBY enables technology-driven yield estimation. Farmers do not operate the module, only Government functionaries have access. For crop insurance claim processing.",
+    "metadata": {
+      "scheme_name": "CROPIC",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Weather Information Network Data Systems (WINDS) portal processes hyper-local weather data from Automatic Weather Stations and Rain Gauges for improving risk assessment and decision-making under PMFBY.",
+    "metadata": {
+      "scheme_name": "WINDS",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Yield Estimation System based on Technology (YES-TECH) Manual provides tech-driven yield estimation system for precise yield assessments at Gram Panchayat level under PMFBY.",
+    "metadata": {
+      "scheme_name": "YES-TECH",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Jan Dhan Darshak App is a mobile application providing citizen centric platform for locating banking touch points such as bank branches, ATMs, Bank Mitras, Post Offices across the country. For citizens seeking banking services.",
+    "metadata": {
+      "scheme_name": "Jan Dhan Darshak App",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "SVANidhi se Samriddhi aims to provide social security benefits to street vendors for holistic development and socio-economic upliftment under PM SVANidhi Scheme. Quality Council of India is implementing partner.",
+    "metadata": {
+      "scheme_name": "SVANidhi se Samriddhi",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Swachh Survekshan is an annual survey assessing cleanliness in Indian cities and towns - the world's largest of its kind, under SBM-Urban 2.0. Quality Council of India is implementation partner.",
+    "metadata": {
+      "scheme_name": "Swachh Survekshan",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Meri LiFE, Mera Swachh Shehar campaign launched by MoHUA in collaboration with MoEFCC under SBM-U 2.0 to spread awareness regarding Mission LiFE and nudge behaviour change of citizens to minimize waste generation.",
+    "metadata": {
+      "scheme_name": "Meri LiFE Mera Swachh Shehar",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Global Housing Technology Challenge - India (GHTC-India) under PMAY-U aims to mainstream innovative construction technologies for sustainable, eco-friendly and disaster-resilient housing. Six Light House Projects implemented in Agartala, Chennai, Indore, Lucknow, Rajkot and Ranchi with approximately 1,000 houses each using shortlisted alternate technology.",
+    "metadata": {
+      "scheme_name": "GHTC-India",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Rural WASH Partners Forum (RWPF) under Jal Jeevan Mission drives innovation in WASH sector through technology, knowledge product development, and information sharing.",
+    "metadata": {
+      "scheme_name": "RWPF",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Swachh Jal Se Suraksha campaign under Jal Jeevan Mission impresses upon States/UTs to make concerted efforts towards taking up water quality monitoring and surveillance activities.",
+    "metadata": {
+      "scheme_name": "Swachh Jal Se Suraksha",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Jalmani Programme under Jal Jeevan Mission involves installation of Stand-Alone Purification System in rural schools since 2008.",
+    "metadata": {
+      "scheme_name": "Jalmani Programme",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Continuous Learning and Activity Portal (CLAP) is an interactive portal funded and supported by World Bank under Namami Gange Yojana, working towards initiating conversations and action around rivers in India.",
+    "metadata": {
+      "scheme_name": "CLAP",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "PRAYAG Platform (Platform for Real-time Analysis of Yamuna, Ganga and their Tributaries) is a real-time monitoring centre for planning and monitoring of projects, river water quality through online dashboards such as Ganga Tarang Portal, Ganga Districts Performance Monitoring System under Namami Gange.",
+    "metadata": {
+      "scheme_name": "PRAYAG",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Swachh Iconic Places (SIP) initiative under SBM-Grameen Phase-II aims to enhance visitors at iconic heritage sites by improving sanitation and cleanliness standards. Implemented with Ministry of Housing and Urban Affairs, Ministry of Tourism, Ministry of Culture, and concerned State/UT governments.",
+    "metadata": {
+      "scheme_name": "Swachh Iconic Places",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Darwaza Band Media Campaign under SBM-Grameen Phase-II encourages behaviour change in men who have toilets but are not using them. Supported by World Bank. 'Darwaza Band - Part 2' focuses on sustaining ODF status of villages.",
+    "metadata": {
+      "scheme_name": "Darwaza Band",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "PM Vishwakarma portal enables enrolment of beneficiaries through Common Service Centres with Aadhaar-based biometric authentication. For traditional artisans and craftspeople seeking benefits under PM Vishwakarma Scheme.",
+    "metadata": {
+      "scheme_name": "PM Vishwakarma Portal",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Meri Sadak App under PMGSY integrated into OMMAS for user friendly and transparent Citizen Feedback and complaint redressal system for rural roads.",
+    "metadata": {
+      "scheme_name": "Meri Sadak App",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Poshan Tracker App under Mission Poshan 2.0 is a job-aid to Anganwadi workers for efficient delivery of services enabling dynamic identification of stunting, wasting, under-weight prevalence among children and last mile tracking of nutrition service delivery.",
+    "metadata": {
+      "scheme_name": "Poshan Tracker App",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Poshan Bhi, Padhai Bhi (PBPB) under Mission Poshan 2.0 is an ECCE program for high-quality pre-school network at AWCs in alignment with NEP 2020. Promotes holistic early childhood education using developmentally appropriate pedagogy and teaching-learning materials in mother tongue.",
+    "metadata": {
+      "scheme_name": "Poshan Bhi Padhai Bhi",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Sanchar Saathi Portal launched by Department of Telecom enables citizens to block, track and check genuineness of used mobile devices. Modules include Centralized Equipment Identity Register (CEIR) for tracing/blocking lost/stolen devices, Know Your Mobile to check mobile connections in subscriber's name, and ASTR (AI and Facial Recognition powered Solution for Telecom SIM Subscriber Verification) to identify fraudulent subscribers.",
+    "metadata": {
+      "scheme_name": "Sanchar Saathi",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Central Equipment Identity Register (CEIR) is citizen centric portal of Department of Telecommunications for tracing lost/stolen mobile devices. Facilitates blocking of devices in network of all telecom operators so that lost/stolen devices cannot be used in India.",
+    "metadata": {
+      "scheme_name": "CEIR",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Mahila Samman Savings Certificates (MSSC) provides two-year tenure savings scheme (valid upto 2025) with fixed interest rate of 7.5% compounded quarterly. Minimum investment Rs.1,000, maximum Rs.2 lakh. Withdrawal up to 40% of eligible balance allowed after one year. For women and girls.",
+    "metadata": {
+      "scheme_name": "Mahila Samman Certificate",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Abhilekh Patal portal provides access to National Archives of India's reference media and digitized collections through internet, with over 1 Crore pages of historical records. For researchers and citizens seeking access to Indian Archival Records.",
+    "metadata": {
+      "scheme_name": "Abhilekh Patal",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Project Dantak established in 1961 by Border Road Organisation (BRO) for constructing motorable roads in Bhutan. Executed notable projects including Paro Airport, Thimphu-Trashigang Highway, Telecommunication and Hydro Power infrastructure. Under Ministry of Defence.",
+    "metadata": {
+      "scheme_name": "Project Dantak",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Strengthening Teaching-Learning and Results for States (STARS) Project is centrally sponsored scheme implemented in six States (Himachal Pradesh, Maharashtra, Odisha, Rajasthan, Madhya Pradesh and Kerala). Components: National level strengthening of learning assessment systems, establishing PARAKH; State level strengthening of Early Childhood Education, classroom instruction, vocational education.",
+    "metadata": {
+      "scheme_name": "STARS",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development) set up in NCERT as independent constituent unit in 2023. Develops Holistic Progress Card (HPC) for Foundational, Preparatory, Middle and Secondary stages. Focus areas: Capacity Development in Competency Based Assessment, Large-Scale Achievement Survey, Equivalence of School Boards, and HPC development.",
+    "metadata": {
+      "scheme_name": "PARAKH",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Credit Guarantee Fund Scheme for Education Loans (CGFSEL) set up by Ministry of Education in 2015. Covers default on education loans up to Rs.7.5 lakh without collateral security or third-party guarantee. Regional Rural Banks now eligible under the scheme.",
+    "metadata": {
+      "scheme_name": "CGFSEL",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "e-Appeals Scheme, 2023 notified by CBDT enables aggrieved assessee to appeal certain orders before Joint Commissioner (Appeals). Personal hearing through video conferencing or video telephony. Person not required to appear personally or through authorized representative.",
+    "metadata": {
+      "scheme_name": "e-Appeals Scheme",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Special Window for Affordable and Mid-Income Housing (SWAMIH) Fund launched in 2019 is social impact fund for completing stressed and stalled residential projects. Provides priority debt financing for completion of stressed, brownfield and RERA-registered residential projects. Sponsored by Ministry of Finance, managed by SBICAP Ventures Ltd.",
+    "metadata": {
+      "scheme_name": "SWAMIH Fund",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Credit Guarantee Scheme for Livestock Sector launched under Animal Husbandry Infrastructure Development Fund (AHIDF). Credit Guarantee Fund Trust of Rs.750 crores established by DAHD provides credit guarantee coverage up to 25% of credit facilities extended to MSMEs in livestock sector. AHIDF provides interest subvention of 3% and loan up to 90% of total project cost.",
+    "metadata": {
+      "scheme_name": "Livestock Credit Guarantee",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Programme for Prevention & Control of NCD (NP-NCD) renamed from NPCDCS includes new diseases such as non-alcoholic fatty liver disease, chronic kidney disease, COPD and Asthma. National NCD Portal enables risk assessment and screening for five common NCDs (hypertension, diabetes, oral/breast/cervical cancers) for population aged above 30 years.",
+    "metadata": {
+      "scheme_name": "NP-NCD",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Thalassemia Bal Sewa Yojana (TBSY) is Coal India CSR-funded Hematopoietic Stem Cell Transplant program providing one-time cure opportunity to underprivileged Thalassemia patients with matched sibling donor. Implemented since 2017 under National Health Mission.",
+    "metadata": {
+      "scheme_name": "TBSY",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "SAKSHAM Learning Management Information System (LMIS) developed by National Institute of Health & Family Welfare (NIHFW) provides dedicated unified platform for online training and medical education to all health professionals in India. Ensures inclusive capacity building from primary health centres to corporate hospitals.",
+    "metadata": {
+      "scheme_name": "SAKSHAM",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Tele MANAS (Tele Mental Health Assistance and Networking Across State) provides free 24*7 tele-mental health services across country, particularly catering to people in remote or under-served areas. Nodal centre: NIMHANS Bengaluru with technical support from IIT Bengaluru and NHRSC.",
+    "metadata": {
+      "scheme_name": "Tele MANAS",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Scheme for Expansion and Modernization of Fire Services in the States launched from Preparedness and Capacity Building Funding Window under NDRF. Total NDRF corpus of Rs.5,000 Crore earmarked. States contribute 25% of project cost (10% for NE/Himalayan States). Rs.500 crore for incentivizing states on legal and infrastructure reforms.",
+    "metadata": {
+      "scheme_name": "Fire Services Modernization",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Project SMART (Station Area Development along Mumbai-Ahmedabad High Speed Rail) jointly signed by MoHUA and Ministry of Railways with JICA. Envisages developing surrounding areas of MAHSR stations to enhance accessibility and promote economic activities.",
+    "metadata": {
+      "scheme_name": "Project SMART",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Aquifer Mapping and Management Programme (NAQUIM) initiated by CGWB since 2012 to map aquifers in the country. Delineates and characterizes aquifers to develop plans for ground water management, providing comprehensive information on geologic framework, hydrologic characteristics, water levels, and contaminants.",
+    "metadata": {
+      "scheme_name": "NAQUIM",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Centrally Sponsored Scheme for Development of Infrastructure Facilities for the Judiciary (since 1993-94) extended till 2026. Fund sharing pattern 60:40 (Centre:State), 90:10 for 8 North-Eastern and 2 Himalayan States, 100% central funding for UTs. For construction of court buildings and residential quarters for Judicial Officers.",
+    "metadata": {
+      "scheme_name": "Judicial Infrastructure",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Fast Track Special Courts (FTSCs) Scheme extended till March 2026. Centrally Sponsored Scheme funded from Nirbhaya Fund for establishing courts for expeditious disposal of rape and POCSO Act cases. Each court comprises 1 Judicial Officer and 7 Staff Members. 30 out of 31 eligible States/UTs have joined.",
+    "metadata": {
+      "scheme_name": "FTSC",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "National SC-ST Hub set up to provide professional support to SC and ST entrepreneurs under Public Procurement Policy for Micro and Small Enterprises Order 2012. Implemented through NSIC. Includes Single Point Registration Scheme, Special Marketing Assistance Scheme. Crossed over 1 lakh beneficiary registrations.",
+    "metadata": {
+      "scheme_name": "National SC-ST Hub",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Gramodyog Vikas Yojana (GVY) is component of Khadi and Gramodyog Vikas Yojana (KGVY) for promotion of village industries through common facilities, technological modernization, training. Verticals: Wellness & Cosmetics Industry, Handmade Paper, Leather & Plastic Industry, Agro Based & Food Processing Industry, Mineral Based Industry, Rural Engineering & New Technology Industry, Service Industry.",
+    "metadata": {
+      "scheme_name": "Gramodyog Vikas Yojana",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Raising & Accelerating MSME Performance (RAMP) program is Central Sector Scheme (2021-22 to 2025-26) funded by World Bank and Government of India. Sub-schemes include MSE GIFT Scheme (green technology adoption with interest subvention), MSE SPICE Scheme (first ever circular economy scheme with credit subsidy), and MSE Scheme on Online Dispute Resolution for Delayed Payments. Environment and Social Assessment mandatory for compliance verification.",
+    "metadata": {
+      "scheme_name": "RAMP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "SAMARTH campaign by Ministry of Rural Development promotes digital transactions at Gram Panchayat level in rural areas, empowering rural communities to participate in digital economy.",
+    "metadata": {
+      "scheme_name": "SAMARTH",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "National Logistics Portal Marine (NLPM) is national maritime single window platform encompassing complete end-to-end logistics solutions. Sagar Setu Mobile App launched for exporters, importers, service providers to exchange documents seamlessly. Integrates with various Port Operating Systems and stakeholder systems.",
+    "metadata": {
+      "scheme_name": "NLPM",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Carbon Credit Trading Scheme (CCTS) 2023 notified under Energy Conservation Act 2001 (as amended in 2022). Sets up carbon credit trading market as India aims to cut emissions by 45% from 2005 levels by 2030.",
+    "metadata": {
+      "scheme_name": "CCTS",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Parvatmala Pariyojana (National Ropeways Development Programme) announced in Union Budget 2022-23 for developing ropeways as ecologically sustainable alternative in difficult hilly areas on PPP mode. Nodal ministry: Ministry of Road Transport and Highways. Plans to develop more than 250 projects in 5 years.",
+    "metadata": {
+      "scheme_name": "Parvatmala",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "One Station One Product (OSOP) scheme launched by Ministry of Railways promotes 'Vocal for Local' vision. Outlets at railway stations showcase and sell indigenous/local products including artefacts by indigenous tribes, handlooms by local weavers. OSOP stalls designed by National Design Institute for uniformity.",
+    "metadata": {
+      "scheme_name": "OSOP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Generic Document Registration System (NGDRS) developed by Ministry of Rural Development enables idea of One Nation One Software. Citizens can do property valuation (including auto calculation of duty) and online document submission. States create state-specific instances and configure software as per requirements.",
+    "metadata": {
+      "scheme_name": "NGDRS",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "GARBH-Ini programme (Interdisciplinary Group for Advanced Research on Birth Outcomes) under Department of Biotechnology identifies genetic markers associated with preterm birth. First in South Asia initiative for elucidating biological and non-biological risks of preterm birth.",
+    "metadata": {
+      "scheme_name": "GARBH-Ini",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "SUPREME (Support for Up-gradation Preventive Repair & Maintenance of Equipment) launched by Department of Science and Technology provides financial support for repair/upgradation/maintenance/retrofitting of Analytical Instrumentation Facilities. Funding pattern 75:25 for private/government institutions, 100% for state-funded institutions. Support up to 3 years.",
+    "metadata": {
+      "scheme_name": "SUPREME",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "VAIBHAV (Vaishvik Bhartiya Vaigyanik) Fellowship Programme connects Indian STEMM diaspora with Indian academic and R&D institutions for collaborative research. For outstanding scientist/technologists of Indian origin (NRI/OCI/PIO) engaged in research activities abroad. Implemented by Department of Science and Technology.",
+    "metadata": {
+      "scheme_name": "VAIBHAV Fellowship",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Atal Vayo Abhyuday Yojana (AVYAY) - Integrated Programme for Senior Citizens (IPSrC) provides financial assistance to eligible organizations for running and maintaining Senior Citizen Homes/Continuous Care Homes. Nearly 1.5 lakh beneficiaries in Senior Citizen homes.",
+    "metadata": {
+      "scheme_name": "AVYAY IPSrC",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Rashtriya Vayoshri Yojana under AVYAY provides aids and assistive living devices to senior citizens belonging to BPL category or those earning less than Rs.15,000 per month.",
+    "metadata": {
+      "scheme_name": "Rashtriya Vayoshri Yojana",
+      "max_income_limit": 180000,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Indiahandmade portal is E-Commerce portal for handicrafts and handloom sector launched by Ministry of Textiles. Provides products from more than 35 lakh handloom weavers and 27 lakh handicraft artisans directly to consumers, eliminating middlemen. Portal enables 62 lakh weavers and artisans to become future e-entrepreneurs.",
+    "metadata": {
+      "scheme_name": "Indiahandmade",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "PM Mega Integrated Textile Sector and Apparel (PM MITRA) Parks inspired by 5F vision (Farm to Fibre to Factory to Fashion to Foreign). Special Purpose Vehicle owned by Centre and State Government jointly oversees implementation. Reduces logistics cost by housing entire value chain at one location. First park launched in Maharashtra's Amravati.",
+    "metadata": {
+      "scheme_name": "PM MITRA",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "International Cooperation (IC) scheme provides financial assistance of up to 95% of airfare and space rent for MSME entrepreneurs to participate in international exhibitions, trade fairs, and buyer-seller meets abroad. Also supports holding international conferences and seminars on topics of interest to MSMEs.",
+    "metadata": {
+      "scheme_name": "International Cooperation",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Assistance to Training Institutions (ATI) provides capital grant for creation/strengthening of infrastructure and support for conducting entrepreneurship development and skill development training programmes. Maximum assistance for infrastructure is Rs.150 lakh on matching basis (50% of project cost). For NER, maximum assistance is Rs.270 lakh or 90% of project cost.",
+    "metadata": {
+      "scheme_name": "ATI",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Marketing Assistance scheme provides financial assistance of up to 95% of airfare and space rent for MSME entrepreneurs participating in exhibitions abroad. For co-sponsoring exhibitions, assistance is limited to 40% of net expenditure subject to maximum of Rs.5 lakh.",
+    "metadata": {
+      "scheme_name": "Marketing Assistance",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) provides collateral-free loans up to Rs.50 lakh for individual MSEs. Both existing and new enterprises are eligible.",
+    "metadata": {
+      "scheme_name": "CGTMSE",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Credit Linked Capital Subsidy (CLCS) for Technology Upgradation provides 15% upfront capital subsidy to MSEs on institutional finance for induction of well-established and improved technologies. Ceiling on loans is Rs.1 crore. Priority given to women entrepreneurs.",
+    "metadata": {
+      "scheme_name": "CLCS Technology Upgradation",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "ISO 9000/ISO 14001 Certification Reimbursement scheme provides reimbursement of charges for acquiring ISO-9000/ISO-14001/HACCP certification to the extent of 75% of expenditure subject to maximum of Rs.75,000 per case. For permanent registered Micro and Small Enterprises.",
+    "metadata": {
+      "scheme_name": "ISO Certification Reimbursement",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Micro & Small Enterprises Cluster Development Programme (MSE-CDP) provides assistance for diagnostic study (max Rs.2.5 lakh), soft interventions (max project cost Rs.25 lakh with 75% GoI contribution), and hard interventions like Common Facility Centres (max eligible project cost Rs.15 crore with 70% GoI contribution). Higher assistance for special category states and clusters with >50% women/micro/SC/ST units.",
+    "metadata": {
+      "scheme_name": "MSE-CDP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Micro Finance Programme provides funds to SIDBI as 'Portfolio Risk Fund' (PRF). MFIs/NGOs contribute 2.5% of loan amount as security deposit and balance 7.5% is adjusted from Government of India funds.",
+    "metadata": {
+      "scheme_name": "Micro Finance Programme",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "MSME Market Development Assistance (MDA) offers funding up to 75% for to and fro air fare for participation in overseas fairs/trade delegations. Also provides funding for producing publicity material (up to 25% of costs), sector specific studies (up to Rs.2 lakh), and contesting anti-dumping cases (50% up to Rs.1 lakh).",
+    "metadata": {
+      "scheme_name": "MSME MDA",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Awards for Individual MSEs recognizes efforts and contribution of MSMEs annually. For deserving entrepreneurs managing MSMEs having permanent registration and in continuous production/servicing for at least last three years.",
+    "metadata": {
+      "scheme_name": "National Awards MSEs",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Marketing Support/Assistance to MSMEs (Bar Code) provides reimbursement of 75% of one-time registration fee and 75% of annual recurring fee for first three years paid by MSEs to GS1 India for use of bar coding. For MSEs with EM-II registration.",
+    "metadata": {
+      "scheme_name": "Bar Code Reimbursement",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Entrepreneurial and Managerial Development of SMEs through Incubators provides funding support for setting up Business Incubators. Cost varies from Rs.4-8 lakh per incubatee/idea, subject to overall ceiling of Rs.62.5 lakh per BI. Total assistance per BI up to Rs.66.5 lakh including infrastructure upgradation, orientation/training, and administrative expenses.",
+    "metadata": {
+      "scheme_name": "SME Incubators",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Building Awareness on Intellectual Property Rights (IPR) provides one-time financial support up to Rs.25,000 for domestic patent, Rs.2 lakh for foreign patent, and up to Rs.1 lakh for GI registration. Also provides funding for awareness programmes (Rs.1 lakh per programme), pilot studies (Rs.2.5 lakh per study), and setting up IP Facilitation Centres (up to Rs.65 lakh).",
+    "metadata": {
+      "scheme_name": "IPR Awareness",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Lean Manufacturing Competitiveness for MSMEs provides financial assistance for implementation of lean manufacturing techniques. 80% by GoI and 20% by beneficiaries for cost of lean manufacturing consultant. For manufacturing MSEs forming a consortium of minimum 6-10 units.",
+    "metadata": {
+      "scheme_name": "Lean Manufacturing",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Design Clinic for Design Expertise to MSMEs Manufacturing Sector (DESIGN) provides GoI contribution of 60% of total approved project cost or Rs.9 lakh (whichever less) for individual MSME, and 60% or Rs.15 lakh (whichever less) for group of 4+ MSMEs. For design awareness workshops, GoI contribution of Rs.60,000 per seminar and 75% subject to maximum of Rs.3 lakh per workshop.",
+    "metadata": {
+      "scheme_name": "DESIGN Clinic",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Marketing Assistance & Technology Upgradation provides reimbursement up to Rs.75,000 per unit for North-East MSMEs for space charge and transport for participation in marketing events. For SC/ST/woman/physically handicapped entrepreneurs, reimbursement up to Rs.30,000 per unit for state/district level trade fairs. Also provides one-time reimbursement of 75% subject to maximum of Rs.1 lakh for ISO certification.",
+    "metadata": {
+      "scheme_name": "Marketing & Tech Upgradation",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Technology and Quality Upgradation Support to MSMEs provides 75% subsidy to manufacturing MSME for licensing of products to national/international standards. Maximum assistance: Rs.1.5 lakh for national standards, Rs.2 lakh for international standards. Also provides 75% funding for awareness programmes (max Rs.75,000 per programme) and 75% for establishing Carbon Credit Accreditation Centres (max Rs.15 lakh).",
+    "metadata": {
+      "scheme_name": "Tech & Quality Upgradation",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Performance and Credit Rating scheme provides reimbursement of rating fee through NSIC. For turnover up to Rs.50 lakh: 75% or Rs.25,000 (whichever less); Rs.50-200 lakh: 75% or Rs.30,000; above Rs.200 lakh: 75% or Rs.40,000. For Micro and Small Enterprises registered in India.",
+    "metadata": {
+      "scheme_name": "Performance & Credit Rating",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Raw Material Assistance scheme provides financial assistance for procurement of raw material (both indigenous and imported) up to 90 days. All procedures, documentation and letter of credit for imports taken care of by NSIC. For registered MSMEs.",
+    "metadata": {
+      "scheme_name": "Raw Material Assistance",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Single Point Registration Scheme (SPRS) registers MSEs for participation in Government purchases. Benefits include tender sets free of cost, exemption from EMD, and 4% procurement earmarked for SC/ST owned units. For MSEs registered with Director of Industries/DIC or having EM Part-II.",
+    "metadata": {
+      "scheme_name": "SPRS",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Bill Discounting scheme covers purchase/discounting of bills arising from genuine trade transactions of small scale units to reputed Public Limited Companies/Government Departments. Interest rates from 12.40% to 13.40% based on rating. Assistance against security of BG/SDR/FDR.",
+    "metadata": {
+      "scheme_name": "Bill Discounting",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Prime Minister's Employment Generation Programme (PMEGP) provides subsidy for new projects. For manufacturing sector: max project cost Rs.25 lakh; for business/service sector: Rs.10 lakh. Subsidy rates: General category urban 15%, rural 25%; Special category (SC/ST/OBC/Minorities/Women/Ex-servicemen/Physically handicapped/NER/Hill areas) urban 25%, rural 35%. Beneficiary must be above 18 years and passed VIII standard for projects above Rs.10 lakh in manufacturing.",
+    "metadata": {
+      "scheme_name": "PMEGP",
+      "max_income_limit": 800000,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Janshree Bima Yojana for Khadi Artisans provides insurance cover to Khadi artisans aged 18-59 years below or marginally above poverty line. Benefits: Natural death Rs.20,000; Accident death Rs.50,000; Permanent disability Rs.50,000; Partial disability Rs.25,000. Scholarship of Rs.300 per quarter for children studying in 9th to 12th standard (max 2 children).",
+    "metadata": {
+      "scheme_name": "Janshree Bima Khadi",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Market Development Assistance (MDA) for Khadi provides financial assistance to institutions @ 20% of value of production of Khadi and Polyvastra, shared among artisans (25%), producing institutions (30%), and selling institutions (45%). For Khadi institutions with valid Khadi certificate categorized as A+, A, B, and C.",
+    "metadata": {
+      "scheme_name": "Khadi MDA",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Coir Udyami Yojana is a credit-linked subsidy scheme for setting up coir units with project cost up to Rs.10 lakh plus working capital (not exceeding 25% of project cost). Subsidy 40% of project cost, beneficiary contribution 5%, bank credit 55%. For individuals, companies, SHGs, NGOs, cooperatives.",
+    "metadata": {
+      "scheme_name": "Coir Udyami Yojana",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Mahila Coir Yojana (MCY) provides 75% cost of motorised Ratt/motorised traditional Ratt as one-time subsidy, subject to ceiling of Rs.7,500 for motorised Ratt and Rs.3,200 for motorised traditional and Electronic Ratt. For rural women artisans in coir producing regions.",
+    "metadata": {
+      "scheme_name": "Mahila Coir Yojana",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Development of Production Infrastructure (DPI) for Coir provides financial assistance for setting up coir units with project cost above Rs.10 lakh. Subsidy @ 25% of project cost subject to maximum: Rs.6 lakh for De-fibering Unit, Rs.4 lakh for Automatic Spinning Unit, Rs.5 lakh for others including Coir Pith Unit. For composite unit, maximum Rs.9 lakh.",
+    "metadata": {
+      "scheme_name": "Coir DPI",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Personal Accident Insurance Scheme for Coir Workers provides compensation: Accident death Rs.50,000; Permanent total disability Rs.50,000; Permanent partial disability Rs.25,000. For coir workers aged 18 years and above. Entire insurance premium paid by Coir Board.",
+    "metadata": {
+      "scheme_name": "Coir Workers Insurance",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "ASPIRE (Scheme for Promotion of Innovation, Entrepreneurship and Agro-Industry) provides one-time grant of 100% of cost of Plant & Machinery or up to Rs.100 lakh (whichever less) for setting up livelihood business incubators. Under PPP mode, grant of 50% or Rs.50 lakh (whichever less). Total budget Rs.62.50 crore for 2014-16.",
+    "metadata": {
+      "scheme_name": "ASPIRE",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Revamped Scheme of Fund for Regeneration of Traditional Industries (SFURTI) provides project outlay: Heritage cluster (1000-2500 artisans) Rs.8 crore; Major cluster (500-1000 artisans) Rs.3 crore; Mini cluster (Up to 500 artisans) Rs.1.5 crore. Soft interventions max Rs.25 lakh (100% funding), Hard interventions 75% scheme funding. For NER/J&K/Hill States, 50% reduction in number of artisans per cluster.",
+    "metadata": {
+      "scheme_name": "SFURTI",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Udaan training programme for unemployed youth of J&K provides employment oriented training in business management, software, BPO. Government bears expenditure on travel from J&K to training destination, boarding & lodging, stipend and placement fee. For graduates, post-graduates and professional degree holders.",
+    "metadata": {
+      "scheme_name": "Udaan J&K",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "National Skill Certification & Monetary Reward (STAR scheme) provides monetary rewards for successful completion of approved training programmes. Average monetary reward of Rs.8,000 per candidate. For candidates of Indian nationality undergoing skill development training from eligible providers. Education minimum 10th class pass and age 18 years and above.",
+    "metadata": {
+      "scheme_name": "STAR Scheme",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY) provides monetary rewards for successful completion of approved training programs. Average monetary reward of Rs.8,000 per candidate. Targets drop out students after class 10 and class 12, with special focus on youth in LWE affected regions, North Eastern States and J&K.",
+    "metadata": {
+      "scheme_name": "PMKVY",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Apprenticeship Training scheme provides monthly stipend ranging from Rs.1,970 to Rs.3,560 per month. For persons 14 years or above fulfilling basic physical and educational standards as per Apprentices Act.",
+    "metadata": {
+      "scheme_name": "Apprenticeship Training",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Craftsmen Training (ITIs) imparts skills in various vocational trades through Industrial Training Institutes at subsidised (minimal) fee. For students with academic qualification from class VIII to class XII depending on trade.",
+    "metadata": {
+      "scheme_name": "ITI Training",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Skill Development in 34 Districts Affected by Left Wing Extremism trains 1,000 youth in long term training and 4,000 youth in short term training with stipend of Rs.5,000 in Private Institutes and Rs.3,500 in Government Institutes. One ITI and two Skill Development Centers in each of 34 districts.",
+    "metadata": {
+      "scheme_name": "LWE Skill Development",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Skill Development Initiative (SDI) provides 100% centrally sponsored demand driven short term training courses based on 'Modular Employable Skills'. For school dropouts, existing workers, ITI graduates.",
+    "metadata": {
+      "scheme_name": "SDI",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Upgradation of 1396 ITIs through PPP provides interest-free loan up to Rs.2.5 crore directly to Institute Management Committee (IMC) based on Institute Development Plan. Loan repayable in 30 years with moratorium of 10 years. For Government ITIs forming IMC with industry members.",
+    "metadata": {
+      "scheme_name": "ITI Upgradation PPP",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Capital Goods Scheme provides one-time grant-in-aid not exceeding 80% of project cost subject to maximum of Rs.48.96 crore for Common Engineering Facility Centres. For technology acquisition, grant up to 25% of cost subject to maximum Rs.10 crore per technology.",
+    "metadata": {
+      "scheme_name": "Capital Goods Scheme",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Excise duty concession to PWDs provides concessional rate of excise duty of 8% (against normal 16% and 24%) on cars specifically designed or fitted with special control devices for physically handicapped persons. Applicant must not have availed concession in last 5 years and not dispose car for 5 years after purchase.",
+    "metadata": {
+      "scheme_name": "Excise Concession PWD",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Financial Assistance for Promotion of Youth Activities and Training (FAPYAT) provides vocational training, entrepreneurship development and exhibitions for youth aged 15-35 years. Financial assistance provided under normative pattern through eligible NGOs.",
+    "metadata": {
+      "scheme_name": "FAPYAT",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "National Programme for Youth and Adolescent Development (NPYAD) provides grants-in-aid up to 50% of approved amount as first installment (up to 90% for State/UT governments, NSS and NYKS). For youth leadership and personality development training. At least one-third beneficiaries from women.",
+    "metadata": {
+      "scheme_name": "NPYAD",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "National Youth Corps (NYC) provides honorarium of Rs.2,500 per month for engagement up to two years in development activities. For young men and women in age group of 18-25 years, minimum 10th class pass.",
+    "metadata": {
+      "scheme_name": "NYC",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Development/Upgradation of Watermills and Micro Hydel Projects provides Central Financial Assistance for watermills owned by women/women entrepreneurs/women NGOs. Incentive to SNA: Rs.3,500 per watermill in mechanical mode, Rs.10,000 per WM in electrical mode, and 1% of subsidy or minimum Rs.25,000 for each MHP.",
+    "metadata": {
+      "scheme_name": "Watermills & MHP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Development of Solar Parks and Ultra Mega Solar Power Projects enables states to meet Renewable Purchase Obligation mandates and provide employment. Implemented through Solar Energy Corporation of India (SECI). States designate agency for development of solar park.",
+    "metadata": {
+      "scheme_name": "Solar Parks",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Wind Resource Assessment in Uncovered/New Areas under NCEF provides 40% of total project cost as reimbursement through C-WET, balance 60% borne by State Nodal Agencies and private developers. For Indian entities: wind farm owners, IPPs, wind farm developers and wind turbine manufacturers.",
+    "metadata": {
+      "scheme_name": "Wind Resource Assessment",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Capacity Building and Technical Assistance (CB&TA) for North Eastern Region provides grant-in-aid for short term (up to 6 months), medium term (6 months to 1 year) and long duration (above 1 year) training courses. First installment 75% for short term, 50% for medium/long term courses.",
+    "metadata": {
+      "scheme_name": "CB&TA NER",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "NEDFi Corporate Finance provides minimum exposure Rs.50 lakh for normal capital expenditure, working capital margin, repayment of high cost debt. For corporates with minimum 3 years profitable operations (5 years for non-NEDFi assisted units).",
+    "metadata": {
+      "scheme_name": "NEDFi Corporate Finance",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NEDFi Equipment Finance provides maximum 70% of cost of equipment plus taxes, minimum assistance Rs.25 lakh. For financially sound profit-making companies in North Eastern States.",
+    "metadata": {
+      "scheme_name": "NEDFi Equipment Finance",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NEDFi Initiative for Development of Entrepreneurs in Agriculture (IDEA) provides composite loan comprising term loan and working capital. Maximum project size Rs.25 lakh, term loan up to 75% of project cost, promoter's contribution 25%. For graduates and post-graduates in agriculture and allied subjects in North Eastern States.",
+    "metadata": {
+      "scheme_name": "NEDFi IDEA",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "NEDFi Micro Finance lends at PLR + 0.5% with processing fee up to 1% of loan amount. Repayment period maximum 5 years. For MFIs and Voluntary Agencies in existence for at least 3 years with good credibility record.",
+    "metadata": {
+      "scheme_name": "NEDFi Micro Finance",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NEDFi Equity Fund provides investment in single project from Rs.50-300 lakh for financing project cost, startup working capital and core current assets. For individual entrepreneurs or groups with viable business plan in North Eastern Region.",
+    "metadata": {
+      "scheme_name": "NEDFi Equity Fund",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NEDFi Opportunity Scheme for Small Enterprises (NoSSE) provides term loan/working capital up to Rs.100 lakh for projects above Rs.50 lakh and up to Rs.200 lakh. For local small entrepreneurs of North East India.",
+    "metadata": {
+      "scheme_name": "NEDFi NoSSE",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "North East Entrepreneurs Development (NEED) provides term loan up to maximum 75% of project cost including one cycle of working capital. Promoter's contribution minimum 25%. For first generation entrepreneurs with technical qualification in relevant field.",
+    "metadata": {
+      "scheme_name": "NEED",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "North-East Handloom Handicrafts (NEHH) provides term loan up to 75% of project cost (max project cost Rs.25 lakh) at 8% interest, repayment period 3-7 years. For manufacturers, designers, experts in handlooms and handicrafts from North-East India.",
+    "metadata": {
+      "scheme_name": "NEHH",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NEDFi Rupee Term Loan (RTL) provides medium to long term financial assistance for new projects/expansion/diversification. Maximum exposure up to 12% of net worth in single project, promoter's contribution minimum 35-40%. For entrepreneurs in North Eastern States.",
+    "metadata": {
+      "scheme_name": "NEDFi RTL",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NEDFi Working Capital Term Loan (WCTL) provides up to maximum 75% of working capital requirement for one cycle of operation. Promoter margin minimum 25%. For units located in North Eastern States.",
+    "metadata": {
+      "scheme_name": "NEDFi WCTL",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NEDFi Women Enterprise Development (WED) provides term loan up to 75% of project cost (max project cost Rs.15 lakh including working capital). Promoter's contribution minimum 25%. For skilled woman entrepreneurs aged 18-50 years in North Eastern States.",
+    "metadata": {
+      "scheme_name": "NEDFi WED",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "North-East Rural Livelihoods Project (NERLP) provides financial assistance through International Development Association (World Bank funded). For women, SHG members and unemployed youth in North Eastern Region.",
+    "metadata": {
+      "scheme_name": "NERLP",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Nai Roshni - Leadership Development of Minority Women provides leadership development training for minority women (Muslims, Sikhs, Christians, Buddhists, Parsis) including neighbours from other communities. Maximum 25 women per batch.",
+    "metadata": {
+      "scheme_name": "Nai Roshni",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Seekho aur Kamao (Learn and Earn) - Skill Development of Minorities provides 100% Central Sector Scheme funding for skill development. Incentive amount of 5% of project cost payable to PIA for successful completion with placements. For minority community applicants aged 14-35 years with minimum Class V qualification.",
+    "metadata": {
+      "scheme_name": "Seekho aur Kamao",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Common Effluent Treatment Plants (CETPs) provides central subsidy 25%, state subsidy 25%, entrepreneurs contribution 20%, loan from financial institutions 30% of project cost. For CETPs in industrial estates or clusters of MSEs.",
+    "metadata": {
+      "scheme_name": "CETP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National scheme of Apprenticeship Training provides monthly stipend shared 50:50 between Central Government and Employer: Graduate engineers Rs.3,560, technicians Rs.2,530, 10+2 vocational pass-outs Rs.1,970. For graduate engineers, diploma holders and 10+2 vocational pass outs.",
+    "metadata": {
+      "scheme_name": "National Apprenticeship Training",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Development of AYUSH Clusters provides assistance restricted to 60% of Project Cost subject to maximum of Rs.15 crore. Remaining 40% arranged by SPV through equity/bank borrowings. For SPV formed by at least 15 enterprises located in existing cluster with minimum 75% manufacturing units.",
+    "metadata": {
+      "scheme_name": "AYUSH Clusters",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Extra Mural Research in AYUSH provides financial support for staff, equipment and contingencies up to maximum of Rs.70 lakh. For medical, scientific and R&D institutions, universities, and GMP compliant AYUSH industries with R&D facilities.",
+    "metadata": {
+      "scheme_name": "AYUSH Research",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Promotion of AYUSH Intervention in Public Health Initiatives provides grant-in-aid with fund utilization: Not more than 25% on establishment/project management, not less than 50% on medicines, remaining 25% on awareness and minor equipment. For Directorates of Health/AYUSH of States/UTs, Government Institutes, and non-profit organizations working in public health for at least five years.",
+    "metadata": {
+      "scheme_name": "AYUSH Public Health",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Promotion of International Co-operation in AYUSH provides reimbursement of 75% expenditure limited to maximum Rs.2 lakh per industry for participation in international exhibitions/trade fairs. For scientific research paper presentation, reimbursement of 90% up to Rs.2 lakh. For drug manufacturers, entrepreneurs, AYUSH institutions, industry representatives.",
+    "metadata": {
+      "scheme_name": "AYUSH International",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Corpus Fund Scheme (CFS) provides land and related infrastructure to SC/ST distributors by public sector oil marketing companies. OMCs facilitate provision of loan and provide working capital to distributors recovered through 100 installments from 13th month of operation.",
+    "metadata": {
+      "scheme_name": "CFS",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Delhi Kerosene Free Scheme provides 50% of Security Deposit of Cylinder and Pressure Regulator borne by Ministry of Petroleum from CSR funds, remaining 50% by Delhi Government. Also provides assistance of rubber pipe and hot plate. For BPL/Antyodaya Anna Yojana card holders in Delhi.",
+    "metadata": {
+      "scheme_name": "Delhi Kerosene Free",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Rajiv Gandhi Gramin LPG Vitran (RGGLV) provides LPG distributorship in rural areas with average monthly sale of 600 cylinders. Minimum savings/investments Rs.2 lakh. For SC/ST category, loan of Rs.1 lakh for godown construction. One-time financial assistance to BPL card holders waiving security deposit. Applicant minimum age 21 years, X standard pass.",
+    "metadata": {
+      "scheme_name": "RGGLV",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Scheme of Mining for Construction Material (Minor Minerals) applicable to mining in Aravalli ranges of Faridabad, Palwal, Gurgaon, Mewat. Period of lease/contract 7-10 years. Financial assistance from Aravalli Rehabilitation Fund.",
+    "metadata": {
+      "scheme_name": "Mining Scheme",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Financial assistance for Administering Road Safety Programmes provides grant not exceeding Rs.5 lakh per project released in three stages: 50% advance, 25% after programme completion, 25% after final report. For NGOs/State/UT/Autonomous Bodies/Educational Institutions engaged in road safety research or field programmes.",
+    "metadata": {
+      "scheme_name": "Road Safety",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "National Highway Accident Relief Services Scheme (NHARSS) provides one ambulance and one crane to NGOs operating on National Highways for accident relief. Organization must have minimum 3 years experience, financial turnover not less than Rs.25 lakh (Rs.10 lakh for J&K, Uttaranchal, HP, Sikkim, NE states).",
+    "metadata": {
+      "scheme_name": "NHARSS",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Antyodaya Anna Yojana (AAY) provides 100% subsidy for poorest of the poor families living in BPL category. For rural areas, application to Panchayat Pradhan; for urban areas, to Notified Area Committee.",
+    "metadata": {
+      "scheme_name": "AAY",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Private Entrepreneurs Guarantee (PEG) scheme augments covered storage capacity through private entrepreneurs. FCI guarantees to hire godowns constructed under scheme for 10 years. Godowns must be of minimum 25,000 MT capacity, preferably with railway siding.",
+    "metadata": {
+      "scheme_name": "PEG",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Allotment of Class-V 'B' Army Surplus Vehicles to Ex-Servicemen or Widows provides 42 types of vehicles from 12 CODs/CVDs on payment of nominal sum. For Ex-Servicemen/widows not re-employed or gainfully resettled, serving personnel due to retire within 6 months, and Ex-Servicemen Cooperative societies with minimum 20 ESM members.",
+    "metadata": {
+      "scheme_name": "Army Surplus Vehicles",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Allotment of Mother Dairy Milk booths and Fruits & Vegetables (Safal) shops provides assured income of Rs.11,000 commission for milk booth, Rs.15,000 for SAFAL booth (first six months). For Ex-Servicemen of rank Naik to JCO, and dependent sons for SAFAL shops. Registration within 6 years of retirement, age not more than 58 years (18-35 for dependent son).",
+    "metadata": {
+      "scheme_name": "Mother Dairy ESM",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Allotment of Regular LPG Distributorship under 18% quota provides fixed remuneration Rs.23,000-25,000 per month with additional incentives for sale beyond 250 kl. Contract period 1-3 years. For Central Govt, State Govt, PSU employees, Defence personnel, War widows/dependents, War disabled.",
+    "metadata": {
+      "scheme_name": "LPG Distributorship ESM",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Coal Loading and Transportation scheme for ESM companies requires authorized capital of Rs.35 lakh shared equally between Directors. Company must employ minimum 75% ESM. Initial sponsorship period 5 years, extendable by 4 years.",
+    "metadata": {
+      "scheme_name": "Coal Loading ESM",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Self Employment and Talent Utilisation (SETU) provides Techno-Financial, Incubation and Facilitation Programme for start-up businesses in technology-driven areas. Initial corpus of Rs.1,000 crore in NITI Aayog for setting up incubation centres and skill development. Aims to create around 100,000 jobs through start-ups.",
+    "metadata": {
+      "scheme_name": "SETU",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Gramin Bhandaran Yojana provides capital investment subsidy for construction/renovation of rural godowns. Subsidy @ 25% for farmers, 15% of project cost for companies. For NGOs, SHGs, companies, cooperatives.",
+    "metadata": {
+      "scheme_name": "Gramin Bhandaran Yojana",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Establishment of Agri-Clinics and Agri-Business Centres provides agripreneurship training for two months on payment basis with free hand-holding support for one year. 100% funding by Government of India. For agriculture graduates.",
+    "metadata": {
+      "scheme_name": "Agri-Clinics",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Horticulture in Open Field provides credit linked back-ended subsidy @ 40% of project cost with Rs.30 lakh ceiling. Project cost Rs.75 lakh per project covering area more than 2 to 5 ha.",
+    "metadata": {
+      "scheme_name": "Horticulture Open Field",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Horticulture in Protected Cover provides credit linked back-ended subsidy @ 50% of cost limited to Rs.56 lakh per project. Project cost Rs.112 lakh per project covering area above 2,500 sq. mt.",
+    "metadata": {
+      "scheme_name": "Horticulture Protected Cover",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Cold Storage Unit - Basic Mezzanine Structure provides credit linked back-ended subsidy @ 35% of project cost. For capacity above 5,000 MT with single temperature zone.",
+    "metadata": {
+      "scheme_name": "Cold Storage Basic",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Cold Chain provides credit linked back-ended subsidy @ 35% of project cost with maximum of Rs.500 lakh. For technology induction and modernisation of cold chain for 5,000 MT capacity.",
+    "metadata": {
+      "scheme_name": "Cold Chain",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Setting up of Plastic Parks provides grant funding up to 50% of project cost with ceiling Rs.40 crore per project. State Government share at least 26% of cash equity of SPV. For State government or state agency SPV with user enterprises.",
+    "metadata": {
+      "scheme_name": "Plastic Parks",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Cluster Development Programme for Pharma Sector (CDP-PS) provides one-time grant-in-aid maximum of Rs.20 crore or 70% of project cost, whichever less. For Special Purpose Vehicle in pharma sector.",
+    "metadata": {
+      "scheme_name": "Pharma Cluster",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Small Exporters Policy (SEP) provides 12-month insurance policy for exporters with anticipated export turnover below Rs.5 crore. Implemented through ECGC branch offices.",
+    "metadata": {
+      "scheme_name": "SEP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Technology Incubation and Development of Entrepreneurs (TIDE) provides grant-in-aid up to Rs.155 lakh payable in installments for setting up/strengthening technology incubation centres in ICT sector. For institutions incorporated for at least 2 years.",
+    "metadata": {
+      "scheme_name": "TIDE",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Support to International Patent Protection in Electronics and IT (SIP-EIT) provides up to 50% of total patent cost by reimbursement with Rs.15 lakh limit. For any registered MSME or TIC.",
+    "metadata": {
+      "scheme_name": "SIP-EIT",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Common Services Centres (CSC) provides ICT enabled front end service delivery points at village level in agriculture, health, education, banking under PPP mode. For Village Level Entrepreneurs appointed by SCAs.",
+    "metadata": {
+      "scheme_name": "CSC",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Pradhan Mantri Mudra Yojana provides loans under three categories: Shishu (up to Rs.50,000), Kishor (Rs.50,000 to Rs.5 lakh), Tarun (Rs.5 lakh to Rs.10 lakh). For micro businesses/units including proprietorship/partnership firms, shopkeepers, transporters, self help groups, artisans, food processors, service providers in rural and urban areas.",
+    "metadata": {
+      "scheme_name": "MUDRA",
+      "max_income_limit": 1000000,
+      "category": "business"
+    }
+  },
+  {
+    "text": "NABARD Warehousing scheme provides loans for construction of warehouses, silos, cold storages with minimum capacity of 5,000 MT. Priority for eastern, north-eastern and food grain deficit states. For agencies owned/sponsored by State/Central Govt, Panchayati Raj institutions, cooperatives, FPOs, private companies, individual entrepreneurs.",
+    "metadata": {
+      "scheme_name": "NABARD Warehousing",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Mega Food Park provides one-time capital grant of 50% of project cost with limit of Rs.50 crore. For farmers, farmers groups, SHGs to link agricultural production and market for value addition.",
+    "metadata": {
+      "scheme_name": "Mega Food Park",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "National Mission on Food Processing (NMFP) is Centrally Sponsored Scheme with funding ratio 75:25 between GoI and states (90:10 for NER, 100% grant for UTs). For food processing industries.",
+    "metadata": {
+      "scheme_name": "NMFP",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Rajiv Rinn Yojana (RRY) provides 50% interest subsidy on loans to construct/extend houses for EWS and LIG segments in urban areas. For beneficiaries in BPL, EWS or LIG categories.",
+    "metadata": {
+      "scheme_name": "RRY",
+      "max_income_limit": 600000,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Aajeevika Skills Development Programme provides skill training and placement for youth aged 18-35 years from rural poor households identified through participatory identification of poor process. BPL status or Gram Panchayat certification sufficient till PIP completed.",
+    "metadata": {
+      "scheme_name": "Aajeevika Skills",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) provides at least 100 days of guaranteed wage employment in a financial year at minimum payout of Rs.120 per day. For unemployed members of rural households who volunteer for unskilled manual work.",
+    "metadata": {
+      "scheme_name": "MGNREGA",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Indira Aawas Yojna provides unit assistance from Rs.45,000 to Rs.48,500 for hilly/difficult areas for rural housing through cost effective, disaster resistant technologies. For SC/ST people, BPL minorities, freed bonded labour.",
+    "metadata": {
+      "scheme_name": "Indira Aawas Yojna",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "Prime Minister's Rural Development Fellows (PMRDF) provides Rs.50,000 monthly stipend during pre-orientation and Rs.75,000 during training for 3-year holistic programme. For graduates in professional/technical subjects like law and medicine.",
+    "metadata": {
+      "scheme_name": "PMRDF",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Science & Technology Entrepreneurship Development (STED) achieves socio-economic development through S&T interventions. For TCOs, NGOs, organisations proven in entrepreneurship development.",
+    "metadata": {
+      "scheme_name": "STED",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Bio-Technology Ignition Grant (BIG) provides up to Rs.50 lakh for enabling creation of spin-offs. For incubatees/recognised bio-tech start-ups.",
+    "metadata": {
+      "scheme_name": "BIG",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Rajiv Gandhi National Fellowship (RGNF) provides JRF and SRF at par with UGC fellowships for pursuit of PG education by disabled. For disabled category scholars admitted to M.Phil and Ph.D.",
+    "metadata": {
+      "scheme_name": "RGNF",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Comprehensive Handlooms Development (CHD) provides need based assistance for integrated development of handlooms and weavers based on number of handlooms in cluster. For State/Central organisations, NGOs involved with handlooms.",
+    "metadata": {
+      "scheme_name": "CHD",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Babasaheb Ambedkar Hastshilp Vikas Yojana provides need based assistance for integrated development of potential handicraft clusters with participation of crafts-persons. Support through social, technological, marketing, financial and cluster specific infrastructure interventions. For apex cooperatives, corporations, state/central agencies.",
+    "metadata": {
+      "scheme_name": "Babasaheb Ambedkar Hastshilp Vikas",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Hunar-Se-Rozgar Tak - Sena Ke Sahyog Se provides off-campus training in food and beverages and food production in tie-up with Army. Cost free application, lodging, boarding, uniforms and stipend. For young persons aged 18-28 years with minimum 8th pass.",
+    "metadata": {
+      "scheme_name": "Hunar-Se-Rozgar Tak",
+      "max_income_limit": 99999999,
+      "category": "student"
+    }
+  },
+  {
+    "text": "Adivasi Mahila Sashaktikaran Yojana provides term loan at concessional rates up to 90% of cost of scheme for economic development of ST women. For Scheduled Tribes women through State Channelising Agency of NSTFDC.",
+    "metadata": {
+      "scheme_name": "Adivasi Mahila Sashaktikaran",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Micro Credit (MC) for SHGs provides loans up to Rs.35,000 per member with Rs.5 lakh limit per SHG for setting up self-employment ventures. For profit-making SHGs of ST women through State Channelising Agency of NSTFDC.",
+    "metadata": {
+      "scheme_name": "ST Micro Credit",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "Support to Training and Employment Programme (STEP) for Women provides skill training and access to credit with funding 100%, 50%, 30% of project cost year-wise. For DRDAs, federations, voluntary organisations, PSUs for women's income generation activities.",
+    "metadata": {
+      "scheme_name": "STEP Women",
+      "max_income_limit": 99999999,
+      "category": "general"
+    }
+  },
+  {
+    "text": "AgriSURE Fund is a Category-II Alternative Investment Fund registered with SEBI with a total corpus of Rs 750 crores. It supports innovative, technology-driven, high-risk startups in agriculture and allied sectors like Agritech, Food Processing, and Waste Management. Managed by NABVENTURES Ltd, it aims to support about 85 startups over a 10-year duration (extendable by 2 years). Funding sources include Rs 250 cr each from Ministry of Agriculture, NABARD, and Private Investors/Banks.",
+    "metadata": {
+      "scheme_name": "AgriSURE Fund",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "PM-AASHA (Pradhan Mantri Annadata Aay Sanrakshan Abhiyan) ensures remunerative prices for farmers and controls price volatility. It includes the Price Support Scheme (PSS), Price Stabilisation Fund (PSF), Price Deficiency Payment Scheme (PDPS), and Market Intervention Scheme (MIS). Financial outlay is ₹35,000 crore up to 2025-26.",
+    "metadata": {
+      "scheme_name": "PM-AASHA",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "Namo Drone Didi empowers women-led Self-Help Groups (SHGs) by providing drone technology for agricultural services like liquid fertilizer and pesticide application. It aims to equip 15,000 SHGs with financial support covering 80% of costs (up to Rs. 8 lakhs). Includes 15-day training (5 days pilot training + 10 days agricultural application).",
+    "metadata": {
+      "scheme_name": "Namo Drone Didi",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "PM Dhan-Dhaanya Krishi Yojana is launched in 100 districts with low productivity to benefit 1.7 crore farmers. It focuses on pulses, vegetables, fruits, hybrid seeds mission, and development of a Grameen Credit Score by Public Sector Banks. Allocations include ₹1,000 crore for Pulses Mission, ₹500 crore for Vegetables & Fruits Mission, and ₹500 crore for Cotton Technology Mission.",
+    "metadata": {
+      "scheme_name": "PM Dhan-Dhaanya Krishi Yojana",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "PM-KMY is a voluntary and contributory pension scheme for Small and Marginal Farmers aged 18-40. Farmers contribute Rs. 55 to Rs. 200 per month based on entry age. Upon reaching 60 years, they receive a monthly pension of Rs. 3,000. Managed by LIC.",
+    "metadata": {
+      "scheme_name": "PM-KMY",
+      "max_income_limit": 500000,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "NMNF (National Mission on Natural Farming) promotes chemical-free agriculture through 15,000 clusters. It plans to set up 10,000 Bio-Input Resource Centres (BRCs) and train 18.75 lakh farmers in practices like Jeevamrit and Beejamrit. Budget allocation is ₹2,481 crore.",
+    "metadata": {
+      "scheme_name": "NMNF",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "e-NWR Credit Guarantee provides guarantee coverage for loans based on Electronic Negotiable Warehouse Receipts. It covers credit risk and warehouseman risk for farmers, MSMEs, and FPOs. Guarantee limits are up to Rs. 75 lakhs for agricultural and Rs. 200 lakhs for non-agricultural loans.",
+    "metadata": {
+      "scheme_name": "e-NWR Credit Guarantee",
+      "max_income_limit": 20000000,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "UNNATI (Uttar Poorva Transformative Industrialization Scheme) targets industrial development and employment in the Northeast Region. Districts are categorized into Zone A and Zone B for incentives. Total corpus is ₹10,037 crore with an employment target of 83,000.",
+    "metadata": {
+      "scheme_name": "UNNATI",
+      "max_income_limit": 99999999,
+      "category": "business"
+    }
+  },
+  {
+    "text": "PM-PRANAM encourages balanced fertilizer use and is financed through savings in existing fertilizer subsidies. 50% of subsidy savings are passed as grants to states for asset creation and rewarding farmers/SHGs.",
+    "metadata": {
+      "scheme_name": "PM-PRANAM",
+      "max_income_limit": 99999999,
+      "category": "farmer"
+    }
+  },
+  {
+    "text": "PM Internship Scheme provides internship opportunities for one crore youth in top 500 companies. Eligible candidates aged 21-24 years receive ₹5,000 per month stipend and a one-time grant of ₹6,000.",
+    "metadata": {
+      "scheme_name": "PM Internship Scheme",
+      "max_income_limit": 800000,
+      "category": "student"
+    }
+  }
+]
